@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aroma & Código - Café Especial</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    
+    <link rel="stylesheet" href="css/My Style.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <h1 class="logo">Aroma & Código</h1>
+
+        <nav class="nav">
+
+            <a href="#menu"><span class="material-symbols-outlined">coffee</span> Menú</a>
+
+            <a href="#contacto"><span class="material-symbols-outlined">mail</span> Contacto</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h2>El mejor grano, la mejor lógica.</h2>
+
+                <p>Disfruta de una experiencia única mientras programas.</p>
+
+                <a href="#menu" class="btn-primary">Ver Catálogo</a>
+
+            </div>
+
+        </section>
+
+        <section id="menu" class="section-container">
+
+            <h2 class="title">Nuestra Carta</h2>
+
+            <table class="coffee-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Producto</th>
+
+                        <th>Origen</th>
+
+                        <th>Precio</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Espresso Italiano</td>
+
+                        <td>Nápoles</td>
+
+                        <td>$4.500</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Latte Art</td>
+
+                        <td>Colombia</td>
+
+                        <td>$6.200</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Cold Brew</td>
+
+                        <td>Etiopía</td>
+
+                        <td>$7.500</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section id="contacto" class="section-container bg-light">
+
+            <h2 class="title">Haz tu Pedido</h2>
+
+            <form class="order-form">
+
+                <div class="form-group">
+
+                    <label for="nombre">Nombre Completo:</label>
+
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+
+                </div>
+                
+                <div class="form-group">
+
+                    <label for="tipo">Tipo de Café:</label>
+
+                    <select id="tipo" name="tipo">
+
+                        <option value="espresso">Espresso</option>
+
+                        <option value="latte">Latte</option>
+
+                        <option value="mocha">Mocha</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="comentarios">Notas Especiales:</label>
+
+                    <textarea id="comentarios" rows="4" placeholder="¿Cómo prefieres tu café?"></textarea>
+
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Pedido</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <p>&copy; 2026 Aroma & Código Café</p>
+
+        <div class="social-links">
+
+            <a href="https://google.com" target="_blank">Google</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
